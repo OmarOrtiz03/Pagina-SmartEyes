@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartEyes | Aprendizaje Inclusivo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Segoe+UI:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --azul-principal: #003366; 
+            --azul-claro: #0055A4;
+            --smarteyes-blanco: #ffffff;
+            --smarteyes-verde: #3B9C2C; 
+            --blanco-fondo: #f4f4f9;
+            --texto-cuerpo: #333333;
+            --fuente-titulo: 'Oswald', sans-serif;
+            --fuente-estandar: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            font-family: var(--fuente-estandar);
+            margin: 0;
+            padding: 0;
+            background-color: var(--blanco-fondo);
+            color: var(--texto-cuerpo);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--azul-principal), var(--azul-claro));
+            padding: 4rem 1rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-gato {
+            max-height: 180px; 
+            width: auto;
+            margin-bottom: 0.5rem; 
+            filter: drop-shadow(0px 8px 12px rgba(0,0,0,0.4)); 
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: var(--fuente-titulo);
+            font-weight: 700; 
+            font-size: 5rem; 
+            letter-spacing: 1px;
+            text-shadow: 2px 4px 6px rgba(0,0,0,0.5);
+        }
+
+        .texto-smart { color: var(--smarteyes-blanco); }
+        .texto-eyes { color: var(--smarteyes-verde); }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            font-family: var(--fuente-estandar);
+            color: var(--azul-principal);
+            border-bottom: 2px solid var(--smarteyes-verde); 
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* --- BOTÓN DE DESCARGA DENTRO DE TARJETA --- */
+        .seccion-descarga {
+            text-align: center;
+            /* Le quitamos el padding extra porque la tarjeta ya tiene */
+            padding: 1rem 0; 
+        }
+
+        #btnDescargar {
+            background-color: var(--azul-principal);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 51, 102, 0.3);
+            transition: background 0.3s, transform 0.2s;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        #btnDescargar:hover {
+            background-color: var(--smarteyes-verde); 
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--texto-cuerpo);
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="gato_inicio_3.png" alt="Logo de SmartEyes" class="logo-gato">
+        <h1>
+            <span class="texto-smart">Smart</span><span class="texto-eyes">Eyes</span>
+        </h1>
+    </header>
+
+    <div class="container">
+        
+        <section class="tarjeta">
+            <h2>¿Por qué lo hacemos?</h2>
+            <p>La educación debe ser accesible para todos. Identificamos que el aprendizaje de un segundo idioma, como el inglés, a menudo depende del uso de periféricos tradicionales (ratón y teclado), lo cual crea una barrera. Este proyecto nace de la necesidad de ofrecer una alternativa de navegación 100% <i>hands-free</i> para entornos educativos.</p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Nuestra Misión</h2>
+            <p>Proveer una herramienta de software interactiva y fluida que permita a los usuarios aprender y practicar inglés de manera autónoma, utilizando únicamente el movimiento de sus ojos para navegar, configurar y resolver ejercicios educativos.</p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Nuestra Visión</h2>
+            <p>Convertirnos en un referente de accesibilidad tecnológica en la educación, demostrando que la integración de hardware de rastreo ocular con arquitecturas en la nube puede crear experiencias de usuario naturales, sin fricciones y altamente efectivas.</p>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Objetivo General</h2>
+            <p>Desarrollar e implementar un sistema interactivo en Unity, respaldado por una base de datos relacional para el guardado de progreso y preferencias (Modo Kiosco), garantizando una experiencia de usuario ergonómica mediante menús y teclados virtuales controlados por la mirada.</p>
+        </section>
+
+        <section class="tarjeta seccion-descarga">
+            <h2>¡Pruébalo ahora!</h2>
+            <p>Descarga la última versión de SmartEyes para Windows.</p>
+            <button id="btnDescargar">Descargar Ejecutable</button>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - SmartEyes | Proyecto de Titulación | Escuela Superior de Cómputo</p>
+    </footer>
+
+    <script>
+        const boton = document.getElementById('btnDescargar');
+
+        boton.addEventListener('click', function() {
+            const archivoDescarga = "https://drive.google.com/file/d/1gxLuH-P6MsRgpJwvsirsBJkNi8TxA-K2/view?usp=sharing"; 
+            
+            const link = document.createElement('a');
+            link.href = archivoDescarga;
+            link.target = "_blank";
+            
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            boton.innerText = "¡Descarga iniciada!";
+            boton.style.backgroundColor = "var(--smarteyes-verde)"; 
+            
+            setTimeout(() => {
+                boton.innerText = "Descargar Ejecutable";
+                boton.style.backgroundColor = "var(--azul-principal)";
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>
